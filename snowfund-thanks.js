@@ -38,7 +38,7 @@
       for (var i = 0; i < n; i++)
         ground[i] = old[Math.min(old.length - 1, Math.round((i * old.length) / n))];
     // 文字とボタンの下端より下だけに積もらせる（画面が小さくても文字が雪に埋もれないように）
-    var inner = gift.querySelector('.gift__more').getBoundingClientRect(),
+    var inner = gift.querySelector('.gift__sub').getBoundingClientRect(),
       top = gift.getBoundingClientRect().top;
     room = Math.max(H * 0.12, H - (inner.bottom - top) - 20);
     target = T(units);
@@ -119,7 +119,7 @@
   function finish() {
     if (done) return;
     done = true;
-    kgEl.textContent = units * 100;
+    if (kgEl) kgEl.textContent = units * 100;
     if (!shown) {
       shown = true;
       gift.classList.add('is-done');
@@ -127,7 +127,8 @@
   }
 
   // ＋1口：もう100kg降らせて積もらせる
-  document.getElementById('more').addEventListener('click', function () {
+  var moreBtn = document.getElementById('more');
+  if (moreBtn) moreBtn.addEventListener('click', function () {
     units++;
     target = T(units);
     done = false;
@@ -184,7 +185,7 @@
     drawGround();
 
     if (!done) {
-      kgEl.textContent = kgNow();
+      if (kgEl) kgEl.textContent = kgNow();
       if (avg() >= target || el > 20000) finish(); // 極端に遅い端末でも20秒で区切る
     }
     raf = requestAnimationFrame(frame);
