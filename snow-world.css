@@ -636,3 +636,36 @@
 .winter-shops .shop-photo:after {
   display: none;
 }
+
+/* キッチンカーの出店日切り替え */
+.winter-shops .shop-days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 26px;
+}
+.winter-shops .shop-days[hidden] {
+  display: none;
+}
+.winter-shops .shop-days button {
+  padding: 8px 16px;
+  border: 1px solid #b9d0e0;
+  border-radius: var(--button-radius);
+  background: #fff;
+  font: 600 12px var(--f-en);
+  letter-spacing: 0.08em;
+  color: #2b5576;
+  cursor: pointer;
+}
+.winter-shops .shop-days button[aria-pressed='true'] {
+  border-color: #153956;
+  background: #153956;
+  color: #fff;
+}
+.winter-shops .shop-days button:focus-visible {
+  outline: 2px solid #153956;
+  outline-offset: 2px;
+}
+.winter-shops .shop-card[hidden] {
+  display: none;
+}
