@@ -128,18 +128,19 @@
 
   // ＋1口：もう100kg降らせて積もらせる
   var moreBtn = document.getElementById('more');
-  if (moreBtn) moreBtn.addEventListener('click', function () {
-    units++;
-    target = T(units);
-    done = false;
-    t0 = performance.now() - 2500;
-    if (reduce) {
-      for (var c = 0; c < cols; c++) ground[c] = target * (1 + 0.12 * Math.sin(c / 9));
-      ctx.clearRect(0, 0, W, H);
-      drawGround();
-      finish();
-    }
-  });
+  if (moreBtn)
+    moreBtn.addEventListener('click', function () {
+      units++;
+      target = T(units);
+      done = false;
+      t0 = performance.now() - 2500;
+      if (reduce) {
+        for (var c = 0; c < cols; c++) ground[c] = target * (1 + 0.12 * Math.sin(c / 9));
+        ctx.clearRect(0, 0, W, H);
+        drawGround();
+        finish();
+      }
+    });
 
   function frame(now) {
     raf = 0;
