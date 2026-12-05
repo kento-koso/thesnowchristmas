@@ -603,11 +603,12 @@
   margin: 12px 0 0;
 }
 .winter-shops .shop-card__days span {
-  padding: 3px 9px;
-  border: 1px solid #b9d0e0;
-  font: 600 10px var(--f-en);
-  letter-spacing: 0.08em;
-  color: #2b5576;
+  padding: 5px 12px;
+  border: 1px solid #9fbdd3;
+  background: #eaf2f8;
+  font: 700 13px var(--f-en);
+  letter-spacing: 0.06em;
+  color: #153956;
 }
 .winter-shops .shop-card__ig {
   display: inline-block;
@@ -641,18 +642,20 @@
 .winter-shops .shop-days {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   margin: 16px 0 26px;
 }
 .winter-shops .shop-days[hidden] {
   display: none;
 }
 .winter-shops .shop-days button {
-  padding: 8px 16px;
-  border: 1px solid #b9d0e0;
+  min-width: 112px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid #9fbdd3;
   border-radius: var(--button-radius);
   background: #fff;
-  font: 600 12px var(--f-en);
+  font: 700 15px var(--f-en);
   letter-spacing: 0.08em;
   color: #2b5576;
   cursor: pointer;
@@ -668,4 +671,16 @@
 }
 .winter-shops .shop-card[hidden] {
   display: none;
+}
+@media (hover: hover) {
+  .winter-shops .shop-days button:hover {
+    border-color: #153956;
+  }
+}
+@media (max-width: 760px) {
+  .winter-shops .shop-days button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 12px 8px;
+  }
 }
