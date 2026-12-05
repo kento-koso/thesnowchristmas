@@ -9,7 +9,7 @@ import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = ('index.html', 'shops.html', 'news.html', 'snowfund.html', 'snowfund-thanks.html')
+PAGES = ('index.html', 'shops.html', 'news.html', 'snowfund.html', 'snowfund-thanks.html', 'privacy.html')
 TOKEN = re.compile(r'{{\s*([\w.]+)\s*}}')
 
 def event_values(config):
