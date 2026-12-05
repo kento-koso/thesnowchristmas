@@ -40,7 +40,7 @@
     />
     <link rel="stylesheet" href="style.css?v=d3f6c8a800c5" />
     <link rel="stylesheet" href="snow-placeholder.css?v=7df30855af22" />
-    <link rel="stylesheet" href="snow-world.css?v=73e5632f28f6" />
+    <link rel="stylesheet" href="snow-world.css?v=39eba50ecf0c" />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap"
       rel="stylesheet"
@@ -284,7 +284,8 @@
           <section class="subsec" aria-label="キッチンカー">
             <p class="label">Kitchen Car</p>
             <h2 class="h-sec">キッチンカー</h2>
-            <div class="blank-grid shop-grid">
+            <div class="shop-days" role="group" aria-label="出店日で絞り込む" hidden></div>
+            <div class="blank-grid shop-grid" id="kitchen-car-grid">
               <article class="blank-card shop-card">
                 <div class="blank-photo shop-photo">
                   <img
@@ -606,9 +607,7 @@
                 </div>
               </article>
             </div>
-            <p class="blank-section-note">
-              ほかにも数台が出店予定です。決まりしだい追加します。<br />メニュー・出店日は変わることがあります。
-            </p>
+            <p class="blank-section-note">メニュー・出店日は変わることがあります。</p>
           </section>
         </div>
       </section>
@@ -704,5 +703,6 @@
 </footer>
 <!-- shared:footer:end -->
     <script src="site-shell.js?v=fa2a79d9534a" defer></script>
+    <script src="shops-days.js?v=cf23fbd79e17" defer></script>
   </body>
 </html>
