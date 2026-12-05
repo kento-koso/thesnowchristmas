@@ -2817,3 +2817,42 @@
     gap: 14px;
   }
 }
+
+/* 01 雪の広場：北海道沼田町とのコラボ投稿（Instagram 2026-11-29） */
+.snow-lp .numata-collab {
+  margin: 20px 0 4px;
+}
+.snow-lp .numata-collab__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.snow-lp .numata-collab__list img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.snow-lp .numata-collab figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.snow-lp .numata-collab figcaption a {
+  color: var(--c-navy);
+  border-bottom: 1px solid currentColor;
+}
+@media (max-width: 560px) {
+  .snow-lp .numata-collab__list {
+    grid-template-columns: repeat(3, 72%);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .snow-lp .numata-collab__list li {
+    scroll-snap-align: start;
+  }
+}
