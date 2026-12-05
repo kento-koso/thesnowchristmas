@@ -649,21 +649,48 @@
   display: none;
 }
 .winter-shops .shop-days button {
+  position: relative;
+  overflow: hidden;
   min-width: 112px;
-  min-height: 48px;
-  padding: 12px 22px;
+  min-height: 52px;
+  padding: 10px 22px 16px;
   border: 1px solid #9fbdd3;
-  border-radius: var(--button-radius);
-  background: #fff;
+  border-radius: 10px;
+  background:
+    radial-gradient(38% 12px at 22% 100%, #fff 98%, transparent 100%),
+    radial-gradient(36% 10px at 76% 100%, #fff 98%, transparent 100%),
+    radial-gradient(30% 8px at 50% 100%, #e6eff6 98%, transparent 100%),
+    linear-gradient(180deg, #f7fafc, #e4eef5);
+  box-shadow:
+    0 1px 0 #fff inset,
+    0 6px 16px rgba(21, 57, 86, 0.14);
   font: 700 15px var(--f-en);
   letter-spacing: 0.08em;
-  color: #2b5576;
+  white-space: nowrap;
+  color: #153956;
   cursor: pointer;
+  transition: transform 0.15s;
+}
+.winter-shops .shop-days button:active {
+  transform: translateY(2px);
 }
 .winter-shops .shop-days button[aria-pressed='true'] {
-  border-color: #153956;
-  background: #153956;
+  border-color: #0d2a44;
+  background:
+    radial-gradient(1.3px 1.3px at 6% 20%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 4% 72%, #dbe8f3 99%, transparent),
+    radial-gradient(1.4px 1.4px at 92% 22%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 96% 70%, #dbe8f3 99%, transparent),
+    radial-gradient(38% 12px at 22% 100%, #fff 98%, transparent 100%),
+    radial-gradient(36% 10px at 76% 100%, #eef4f9 98%, transparent 100%),
+    radial-gradient(30% 8px at 50% 100%, #c9dcea 98%, transparent 100%),
+    linear-gradient(180deg, #0d2840 0%, #163a5c 60%, #2b5d88 100%);
+  box-shadow:
+    0 10px 24px rgba(13, 42, 68, 0.35),
+    0 0 0 3px #fff,
+    0 0 0 4px #9fbdd3;
   color: #fff;
+  text-shadow: 0 1px 2px rgba(5, 20, 35, 0.6);
 }
 .winter-shops .shop-days button:focus-visible {
   outline: 2px solid #153956;
@@ -681,6 +708,6 @@
   .winter-shops .shop-days button {
     flex: 1 1 0;
     min-width: 0;
-    padding: 12px 8px;
+    padding: 10px 8px 16px;
   }
 }
