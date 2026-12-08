@@ -624,14 +624,15 @@
 
 /* 出店者カード：写真が届いた店は写真を敷く（写真に雪の飾りは重ねない） */
 .winter-shops .shop-photo {
+  aspect-ratio: auto;
+  display: block;
   background: #dfeaf2;
 }
+/* 写真は元画像の縦横比のまま全体を見せる（切り抜かない） */
 .winter-shops .shop-photo img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 .winter-shops .shop-photo:before,
 .winter-shops .shop-photo:after {
