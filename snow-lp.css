@@ -2926,3 +2926,12 @@
 .snow-lp .snowguide__body p {
   margin: 0 0 6px;
 }
+.snow-lp .way > .snowguide {
+  grid-column: 1/-1;
+  margin: 4px 0 0;
+}
+@media (max-width: 760px) {
+  .snow-lp .way > .snowguide {
+    margin: 20px 12px 0;
+  }
+}
