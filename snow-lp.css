@@ -2856,3 +2856,73 @@
     scroll-snap-align: start;
   }
 }
+
+/* 雪の広場：ご参加ガイド（12/11） */
+.snow-lp .snowguide {
+  margin-top: 20px;
+  border: 1px solid #b9cbd3;
+  border-radius: 1px;
+  background: #ffffffb3;
+}
+.snow-lp .snowguide summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 13px 40px 13px 15px;
+  position: relative;
+  font-size: 12px;
+  font-weight: 700;
+}
+.snow-lp .snowguide summary::-webkit-details-marker {
+  display: none;
+}
+.snow-lp .snowguide summary::after {
+  content: '+';
+  position: absolute;
+  right: 15px;
+  top: 9px;
+  font-size: 18px;
+}
+.snow-lp .snowguide[open] summary::after {
+  content: '−';
+}
+.snow-lp .snowguide__body {
+  padding: 0 15px 16px;
+  font-size: 11px;
+  line-height: 1.9;
+}
+.snow-lp .snowguide__body h4 {
+  font-size: 12px;
+  margin: 16px 0 6px;
+  padding-top: 12px;
+  border-top: 1px solid #dbe6eb;
+}
+.snow-lp .snowguide__body h4:first-child {
+  margin-top: 0;
+}
+.snow-lp .snowguide__body dl {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  gap: 2px 10px;
+  margin: 0 0 6px;
+}
+.snow-lp .snowguide__body dt {
+  font-weight: 700;
+}
+.snow-lp .snowguide__body dd {
+  margin: 0;
+}
+.snow-lp .snowguide__body ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.snow-lp .snowguide__body li {
+  padding-left: 1em;
+  text-indent: -1em;
+}
+.snow-lp .snowguide__body li::before {
+  content: '・';
+}
+.snow-lp .snowguide__body p {
+  margin: 0 0 6px;
+}
