@@ -2857,81 +2857,134 @@
   }
 }
 
-/* 雪の広場：ご参加ガイド（12/11） */
-.snow-lp .snowguide {
-  margin-top: 20px;
+/* 雪の広場：ご参加ガイド（12/11・重ねて開く） */
+.snow-lp .snowguide-open {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 4px;
+  padding: 14px 16px;
   border: 1px solid #b9cbd3;
   border-radius: 1px;
   background: #ffffffb3;
-}
-.snow-lp .snowguide summary {
-  list-style: none;
+  color: #183c5a;
+  font: 700 12px var(--f-ja);
   cursor: pointer;
-  padding: 13px 40px 13px 15px;
-  position: relative;
-  font-size: 12px;
-  font-weight: 700;
+  text-align: left;
 }
-.snow-lp .snowguide summary::-webkit-details-marker {
-  display: none;
+.snow-lp .snowguide-open:hover {
+  background: #fff;
 }
-.snow-lp .snowguide summary::after {
-  content: '+';
-  position: absolute;
-  right: 15px;
-  top: 9px;
-  font-size: 18px;
+.snow-lp .snowguide-open i {
+  font-style: normal;
 }
-.snow-lp .snowguide[open] summary::after {
-  content: '−';
+.snowguide-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(720px, calc(100% - 32px));
+  max-height: calc(100svh - 48px);
+  overflow: auto;
+  padding: 44px 40px 36px;
+  border: 2px solid #5285ad;
+  border-radius: 24px;
+  color: #173d5c;
+  background: #f8fbfc url('img/winter/paper-grain.svg');
+  box-shadow: 0 25px 100px #06172b40;
 }
-.snow-lp .snowguide__body {
-  padding: 0 15px 16px;
-  font-size: 11px;
-  line-height: 1.9;
+.snowguide-dialog::backdrop {
+  background: #071d35b8;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
-.snow-lp .snowguide__body h4 {
-  font-size: 12px;
-  margin: 16px 0 6px;
-  padding-top: 12px;
+.snowguide-dialog[open] {
+  animation: people-dialog-in 0.22s ease-out;
+}
+.snowguide-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  width: 42px;
+  height: 42px;
+  margin: -28px -22px 0 0;
+  border: 1px solid #c6d9e5;
+  border-radius: 3px;
+  background: #f8fbfc;
+  color: #173d5c;
+  font:
+    300 28px/1 Arial,
+    sans-serif;
+  cursor: pointer;
+}
+.snowguide-dialog__eyebrow {
+  font: 10px var(--f-en);
+  letter-spacing: 0.17em;
+  color: #69879b;
+  margin-bottom: 10px;
+}
+#snowguide-dialog-h {
+  font: 500 22px/1.6 var(--jp-serif);
+  margin-bottom: 18px;
+}
+.snowguide__body {
+  clear: both;
+  font-size: 13px;
+  line-height: 1.95;
+}
+.snowguide__body h4 {
+  font-size: 14px;
+  margin: 22px 0 8px;
+  padding-top: 16px;
   border-top: 1px solid #dbe6eb;
 }
-.snow-lp .snowguide__body h4:first-child {
+.snowguide__body h4:first-child {
   margin-top: 0;
 }
-.snow-lp .snowguide__body dl {
+.snowguide__body dl {
   display: grid;
-  grid-template-columns: 6em 1fr;
-  gap: 2px 10px;
-  margin: 0 0 6px;
+  grid-template-columns: 6.5em 1fr;
+  gap: 2px 12px;
+  margin: 0 0 8px;
 }
-.snow-lp .snowguide__body dt {
+.snowguide__body dt {
   font-weight: 700;
 }
-.snow-lp .snowguide__body dd {
+.snowguide__body dd {
   margin: 0;
 }
-.snow-lp .snowguide__body ul {
+.snowguide__body ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.snow-lp .snowguide__body li {
+.snowguide__body li {
   padding-left: 1em;
   text-indent: -1em;
 }
-.snow-lp .snowguide__body li::before {
+.snowguide__body li::before {
   content: '・';
 }
-.snow-lp .snowguide__body p {
-  margin: 0 0 6px;
-}
-.snow-lp .way > .snowguide {
-  grid-column: 1/-1;
-  margin: 4px 0 0;
+.snowguide__body p {
+  margin: 0 0 8px;
 }
 @media (max-width: 760px) {
-  .snow-lp .way > .snowguide {
+  .snow-lp .snowguide-open {
     margin: 20px 12px 0;
+    width: calc(100% - 24px);
+  }
+  .snowguide-dialog {
+    padding: 36px 20px 28px;
+    border-radius: 18px;
+  }
+  .snowguide-close {
+    margin: -24px -8px 0 0;
+  }
+  #snowguide-dialog-h {
+    font-size: 18px;
+  }
+  .snowguide__body {
+    font-size: 12px;
   }
 }
