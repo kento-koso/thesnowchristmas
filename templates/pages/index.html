@@ -514,8 +514,24 @@
                 <i aria-hidden="true">→</i>
               </a>
             </div>
-            <details class="snowguide">
-              <summary>雪のあそびエリア ご参加ガイド</summary>
+            <button
+              type="button"
+              class="snowguide-open"
+              aria-haspopup="dialog"
+              aria-controls="snowguide-dialog"
+            >
+              <span>雪のあそびエリア ご参加ガイド</span><i aria-hidden="true">→</i>
+            </button>
+            <dialog
+              class="snowguide-dialog"
+              id="snowguide-dialog"
+              aria-labelledby="snowguide-dialog-h"
+            >
+              <button type="button" class="snowguide-close" aria-label="閉じる">
+                <span aria-hidden="true">×</span>
+              </button>
+              <p class="snowguide-dialog__eyebrow">PLAY SNOW PARK / GUIDE</p>
+              <h2 id="snowguide-dialog-h">雪のあそびエリア ご参加ガイド</h2>
               <div class="snowguide__body">
                 <h4>開催概要</h4>
                 <dl>
@@ -583,7 +599,7 @@
                   </li>
                 </ul>
               </div>
-            </details>
+            </dialog>
           </article>
 
           <!-- 2 メダリストのトークショー -->
@@ -1507,5 +1523,6 @@
     <script src="snow-atmosphere.js" defer></script>
     <script src="site-shell.js" defer></script>
     <script src="people.js" defer></script>
+    <script src="snowguide.js" defer></script>
   </body>
 </html>
