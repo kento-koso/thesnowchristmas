@@ -2859,20 +2859,17 @@
 
 /* 雪の広場：ご参加ガイド（12/11・重ねて開く） */
 .snow-lp .snowguide-open {
-  grid-column: 1/-1;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  margin-top: 4px;
-  padding: 14px 16px;
-  border: 1px solid #b9cbd3;
+  gap: 14px;
+  margin-top: 16px;
+  padding: 11px 16px;
+  border: 1px solid #5285ad;
   border-radius: 1px;
-  background: #ffffffb3;
+  background: #fff;
   color: #183c5a;
   font: 700 12px var(--f-ja);
   cursor: pointer;
-  text-align: left;
 }
 .snow-lp .snowguide-open:hover {
   background: #fff;
@@ -2970,10 +2967,6 @@
   margin: 0 0 8px;
 }
 @media (max-width: 760px) {
-  .snow-lp .snowguide-open {
-    margin: 20px 12px 0;
-    width: calc(100% - 24px);
-  }
   .snowguide-dialog {
     padding: 36px 20px 28px;
     border-radius: 18px;
