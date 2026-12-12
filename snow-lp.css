@@ -2986,3 +2986,21 @@
 .snow-lp .way__ph.way__ph--square {
   aspect-ratio: 1;
 }
+
+/* 02〜06 本文の続き */
+.snow-lp .way__more summary {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #2f5a78;
+  text-decoration: underline;
+  cursor: pointer;
+  list-style: none;
+}
+.snow-lp .way__more summary::-webkit-details-marker,
+.snow-lp .way__more-close,
+.snow-lp .way__more[open] .way__more-open {
+  display: none;
+}
+.snow-lp .way__more[open] .way__more-close {
+  display: inline;
+}
