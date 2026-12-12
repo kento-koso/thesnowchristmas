@@ -2981,3 +2981,8 @@
     font-size: 12px;
   }
 }
+
+/* 05 ペインティングWS：正方形の告知画像を切らずに見せる */
+.snow-lp .way__ph.way__ph--square {
+  aspect-ratio: 1;
+}

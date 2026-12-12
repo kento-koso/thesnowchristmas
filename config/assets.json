@@ -55,22 +55,6 @@
     "height": 1620,
     "mode": "quality-88"
   },
-  "img/m/p5_ws.jpg": {
-    "path": "img/optimized/m/p5_ws.c80f08042d21.webp",
-    "sourceBytes": 130062,
-    "outputBytes": 79300,
-    "width": 900,
-    "height": 900,
-    "mode": "quality-88"
-  },
-  "img/m/p6.jpg": {
-    "path": "img/optimized/m/p6.69de053f8a5f.webp",
-    "sourceBytes": 214343,
-    "outputBytes": 169802,
-    "width": 1366,
-    "height": 1536,
-    "mode": "quality-88"
-  },
   "img/m/shops_market.jpg": {
     "path": "img/optimized/m/shops_market.ef33b5a90bd6.webp",
     "sourceBytes": 192632,
@@ -149,6 +133,14 @@
     "outputBytes": 41170,
     "width": 1000,
     "height": 1000,
+    "mode": "quality-88"
+  },
+  "img/m/p5_painting.jpg": {
+    "path": "img/optimized/m/p5_painting.fcc43c6d7f33.webp",
+    "sourceBytes": 245954,
+    "outputBytes": 103520,
+    "width": 900,
+    "height": 900,
     "mode": "quality-88"
   }
 }
