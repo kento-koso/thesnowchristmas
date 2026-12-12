@@ -2858,7 +2858,8 @@
 }
 
 /* 雪の広場：ご参加ガイド（12/11・重ねて開く） */
-.snow-lp .snowguide-open {
+.snow-lp .snowguide-open,
+.snow-lp .way__more summary {
   display: inline-flex;
   align-items: center;
   gap: 14px;
@@ -2874,7 +2875,8 @@
 .snow-lp .snowguide-open:hover {
   background: #fff;
 }
-.snow-lp .snowguide-open i {
+.snow-lp .snowguide-open i,
+.snow-lp .way__more i {
   font-style: normal;
 }
 .snowguide-dialog {
@@ -2982,18 +2984,12 @@
   }
 }
 
-/* 05 ペインティングWS：正方形の告知画像を切らずに見せる */
+/* 05 正方形・02〜06 本文の続き */
 .snow-lp .way__ph.way__ph--square {
   aspect-ratio: 1;
 }
 
-/* 02〜06 本文の続き */
 .snow-lp .way__more summary {
-  margin-top: 10px;
-  font-size: 11px;
-  color: #2f5a78;
-  text-decoration: underline;
-  cursor: pointer;
   list-style: none;
 }
 .snow-lp .way__more summary::-webkit-details-marker,
@@ -3003,4 +2999,10 @@
 }
 .snow-lp .way__more[open] .way__more-close {
   display: inline;
+}
+.snow-lp .way__more i {
+  transition: transform 0.2s;
+}
+.snow-lp .way__more[open] i {
+  transform: rotate(45deg);
 }
