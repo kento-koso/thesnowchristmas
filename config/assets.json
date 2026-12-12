@@ -142,5 +142,13 @@
     "width": 900,
     "height": 900,
     "mode": "quality-88"
+  },
+  "img/m/p7_bistrovino.jpg": {
+    "path": "img/optimized/m/p7_bistrovino.e3340a61606d.webp",
+    "sourceBytes": 270362,
+    "outputBytes": 79218,
+    "width": 1000,
+    "height": 750,
+    "mode": "quality-80"
   }
 }
