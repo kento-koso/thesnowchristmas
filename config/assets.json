@@ -182,5 +182,21 @@
     "width": 1048,
     "height": 1562,
     "mode": "quality-82"
+  },
+  "img/m/p10_photostudio.jpg": {
+    "path": "img/optimized/m/p10_photostudio.efc27de260d9.webp",
+    "sourceBytes": 446749,
+    "outputBytes": 317982,
+    "width": 1000,
+    "height": 1000,
+    "mode": "quality-88"
+  },
+  "img/m/p11_loska.jpg": {
+    "path": "img/optimized/m/p11_loska.b4296d310915.webp",
+    "sourceBytes": 188897,
+    "outputBytes": 88960,
+    "width": 999,
+    "height": 999,
+    "mode": "quality-88"
   }
 }
