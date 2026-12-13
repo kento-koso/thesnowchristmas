@@ -2997,6 +2997,14 @@
   width: 100%;
   height: auto;
 }
+/* 09 縦長のポスターは切らずに枠内に収める */
+.snow-lp .way__ph.way__ph--poster {
+  aspect-ratio: 1;
+  background: #0d1a2e;
+}
+.snow-lp .way__ph.way__ph--poster img {
+  object-fit: contain;
+}
 /* 08 横長の集合写真は切らずに表示 */
 .snow-lp .way__ph.way__ph--wide {
   aspect-ratio: 1200 / 553;
