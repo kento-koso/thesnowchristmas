@@ -158,5 +158,21 @@
     "width": 1200,
     "height": 553,
     "mode": "quality-80"
+  },
+  "img/m/p4_toner_facade.jpg": {
+    "path": "img/optimized/m/p4_toner_facade.11edb672c95a.webp",
+    "sourceBytes": 228614,
+    "outputBytes": 50296,
+    "width": 1200,
+    "height": 801,
+    "mode": "quality-80"
+  },
+  "img/m/p4_toner_drink.jpg": {
+    "path": "img/optimized/m/p4_toner_drink.b6aa9d30469c.webp",
+    "sourceBytes": 170223,
+    "outputBytes": 53986,
+    "width": 1464,
+    "height": 1118,
+    "mode": "quality-82"
   }
 }

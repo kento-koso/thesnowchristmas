@@ -2988,6 +2988,15 @@
 .snow-lp .way__ph.way__ph--square {
   aspect-ratio: 1;
 }
+/* 04 もっと見るの中の写真 */
+.snow-lp .way__more-ph {
+  margin: 4px 0 12px;
+}
+.snow-lp .way__more-ph img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 /* 08 横長の集合写真は切らずに表示 */
 .snow-lp .way__ph.way__ph--wide {
   aspect-ratio: 1200 / 553;
