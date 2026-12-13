@@ -150,5 +150,13 @@
     "width": 1000,
     "height": 750,
     "mode": "quality-80"
+  },
+  "img/m/p8_kidsdance.jpg": {
+    "path": "img/optimized/m/p8_kidsdance.02b7faa90b18.webp",
+    "sourceBytes": 346466,
+    "outputBytes": 119194,
+    "width": 1200,
+    "height": 553,
+    "mode": "quality-80"
   }
 }
