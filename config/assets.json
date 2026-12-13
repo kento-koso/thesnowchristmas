@@ -174,5 +174,13 @@
     "width": 1464,
     "height": 1118,
     "mode": "quality-82"
+  },
+  "img/m/p9_livepaint.jpg": {
+    "path": "img/optimized/m/p9_livepaint.e3bed4903a56.webp",
+    "sourceBytes": 273728,
+    "outputBytes": 99612,
+    "width": 1048,
+    "height": 1562,
+    "mode": "quality-82"
   }
 }
