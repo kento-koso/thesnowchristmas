@@ -2988,6 +2988,10 @@
 .snow-lp .way__ph.way__ph--square {
   aspect-ratio: 1;
 }
+/* 08 横長の集合写真は切らずに表示 */
+.snow-lp .way__ph.way__ph--wide {
+  aspect-ratio: 1200 / 553;
+}
 
 .snow-lp .way__more summary {
   list-style: none;
