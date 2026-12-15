@@ -198,5 +198,13 @@
     "width": 999,
     "height": 999,
     "mode": "quality-88"
+  },
+  "img/m/p12_squishy.jpg": {
+    "path": "img/optimized/m/p12_squishy.f217907c5217.webp",
+    "sourceBytes": 163138,
+    "outputBytes": 80684,
+    "width": 615,
+    "height": 411,
+    "mode": "quality-88"
   }
 }
