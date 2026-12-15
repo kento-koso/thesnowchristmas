@@ -3009,6 +3009,10 @@
 .snow-lp .way__ph.way__ph--wide {
   aspect-ratio: 1200 / 553;
 }
+/* 12 文字入りの告知画像は切らずに表示 */
+.snow-lp .way__ph.way__ph--flyer {
+  aspect-ratio: 615 / 411;
+}
 
 .snow-lp .way__more summary {
   list-style: none;
