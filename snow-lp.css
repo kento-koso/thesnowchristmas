@@ -3024,6 +3024,10 @@
 .snow-lp .way__ph.way__ph--flyer {
   aspect-ratio: 615 / 411;
 }
+/* 12 内容を開かなくても予約できるボタン */
+.snow-lp .way__more + .btn {
+  margin-top: 12px;
+}
 
 .snow-lp .way__more summary {
   list-style: none;
