@@ -3049,7 +3049,7 @@
 /* タイムテーブル（IG告知と同じ紺×金のトンマナ） */
 .snow-lp .ttable {
   --tt-gold: #d9c08a;
-  width: min(1040px, calc(100% - 100px));
+  width: min(1200px, calc(100% - 60px));
   margin: 70px auto 0;
   padding: 46px 42px 36px;
   color: #fff;
@@ -3110,7 +3110,7 @@
 .snow-lp .ttable__grid {
   --slot: 19px;
   display: grid;
-  grid-template-columns: 3.1em repeat(3, 1fr);
+  grid-template-columns: 3.1em repeat(3, 1fr) 34px 34px;
   grid-template-rows: auto repeat(34, var(--slot)) 6px;
   column-gap: 6px;
   position: relative;
@@ -3212,6 +3212,23 @@
   padding: 0 4px;
   line-height: 1.2;
 }
+.snow-lp .ttable__area--x {
+  writing-mode: vertical-rl;
+  justify-content: flex-end;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+.snow-lp .ttable__ev--v {
+  writing-mode: vertical-rl;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 2px;
+  letter-spacing: 0.12em;
+}
+.snow-lp .ttable__ev--v time {
+  letter-spacing: 0.04em;
+}
 .snow-lp .ttable .visually-hidden {
   position: absolute;
   width: 1px;
@@ -3242,7 +3259,7 @@
   }
   .snow-lp .ttable__grid {
     --slot: 17px;
-    grid-template-columns: 2.7em repeat(3, 1fr);
+    grid-template-columns: 2.7em repeat(3, 1fr) 20px 20px;
     column-gap: 3px;
   }
   .snow-lp .ttable__area {
@@ -3252,6 +3269,15 @@
   .snow-lp .ttable__ev {
     font-size: 10px;
     padding: 2px 3px;
+  }
+  .snow-lp .ttable__area--x {
+    font-size: 10px;
+  }
+  .snow-lp .ttable__ev--v {
+    padding: 6px 0;
+  }
+  .snow-lp .ttable__ev--v time {
+    display: none;
   }
   .snow-lp .ttable__ev--short time,
   .snow-lp a.ttable__ev[href='#talk'] time,
