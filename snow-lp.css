@@ -3254,7 +3254,8 @@
     padding: 2px 3px;
   }
   .snow-lp .ttable__ev--short time,
-  .snow-lp a.ttable__ev[href='#talk'] time {
+  .snow-lp a.ttable__ev[href='#talk'] time,
+  .snow-lp a.ttable__ev[href='#livepaint'] time {
     display: none;
   }
 }
