@@ -2857,6 +2857,17 @@
   }
 }
 
+/* 雪の広場：YouTube埋め込み（12/16） */
+.snow-lp .snow-video__frame {
+  aspect-ratio: 16 / 9;
+}
+.snow-lp .snow-video__frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 /* 雪の広場：ご参加ガイド（12/11・重ねて開く） */
 .snow-lp .snowguide-open,
 .snow-lp .way__more summary {
