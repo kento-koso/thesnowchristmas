@@ -3258,3 +3258,73 @@
     display: none;
   }
 }
+/* 会場マップの一覧：ピンと同じ丸数字＋大きめの名前 */
+.snow-lp .vmap__list {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 26px;
+  font-size: 16px;
+}
+.snow-lp .vmap__list a {
+  grid-template-columns: 38px 1fr;
+  column-gap: 12px;
+  row-gap: 2px;
+  align-items: center;
+  align-content: center;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #d3dee6;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #183c5a;
+  transition: border-color 0.2s;
+}
+.snow-lp .vmap__list a:hover {
+  border-color: #183c5a;
+}
+.snow-lp .vmap__list b {
+  grid-row: 1 / span 2;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #163e65;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.snow-lp .vmap__list small {
+  grid-column: 2;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5b7b91;
+}
+.snow-lp .vmap__list a:not(:has(small)) b {
+  grid-row: auto;
+}
+@media (max-width: 1050px) {
+  .snow-lp .vmap__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .snow-lp .vmap__list {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .snow-lp .vmap__list a {
+    grid-template-columns: 32px 1fr;
+    padding: 11px 14px;
+    font-size: 15px;
+  }
+  .snow-lp .vmap__list b {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+  .snow-lp .vmap__list small {
+    font-size: 12px;
+  }
+}
