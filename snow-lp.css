@@ -2995,24 +2995,6 @@
   }
 }
 
-/* PCでは紹介カードを3列に */
-@media (min-width: 1051px) {
-  .program-grid {
-    width: min(1200px, calc(100% - 100px));
-    grid-template-columns: repeat(3, 1fr);
-    gap: 56px 38px;
-  }
-  .snow-lp .way:nth-child(3),
-  .snow-lp .way:nth-child(5) {
-    margin-top: 0;
-  }
-  .snow-lp .way:nth-child(3n) {
-    margin-top: 36px;
-  }
-  .snow-lp .way__h {
-    font-size: 20px;
-  }
-}
 /* 05 正方形・02〜06 本文の続き */
 .snow-lp .way__ph.way__ph--square {
   aspect-ratio: 1;
