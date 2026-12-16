@@ -3127,6 +3127,24 @@
   color: #fff;
   border-bottom: 1px solid var(--tt-gold);
 }
+.snow-lp a.ttable__area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+}
+.snow-lp .ttable__area small {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--tt-gold);
+}
+.snow-lp a.ttable__area:hover small {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .snow-lp .ttable__hour {
   grid-column: 1 / -1;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
