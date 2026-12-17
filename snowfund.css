@@ -1395,3 +1395,59 @@
     transform: translate(-100%, -50%) translateX(-14px);
   }
 }
+.rec-map__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.rec-map__reveal {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 2.4s cubic-bezier(0.45, 0, 0.25, 1);
+}
+.rec-map__goal,
+.rec-map__pin--to {
+  opacity: 0;
+  transition: opacity 0.5s ease 2.3s;
+}
+.rec-map__runner {
+  opacity: 0;
+}
+.rec-map__ripple {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.rec-map.is-drawn .rec-map__reveal {
+  stroke-dashoffset: 0;
+}
+.rec-map.is-drawn .rec-map__goal,
+.rec-map.is-drawn .rec-map__pin--to {
+  opacity: 1;
+}
+.rec-map.is-running .rec-map__runner {
+  opacity: 1;
+}
+.rec-map.is-drawn .rec-map__ripple {
+  animation: rec-ripple 2s ease-out 2.4s infinite;
+}
+@keyframes rec-ripple {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(3.2);
+  }
+}
+.rec-map.is-static .rec-map__reveal {
+  transition: none;
+}
+.rec-map.is-static .rec-map__goal,
+.rec-map.is-static .rec-map__pin--to {
+  transition: none;
+}
+.all-motion-paused .rec-map__ripple {
+  animation: none;
+}
