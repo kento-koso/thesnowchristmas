@@ -46,7 +46,7 @@
     <link rel="stylesheet" href="snow-placeholder.css?v=7df30855af22" />
     <link rel="stylesheet" href="snow-header.css?v=7d233cddd7c9" />
     <link rel="stylesheet" href="site-shell.css?v=6f11c692727e" />
-    <link rel="stylesheet" href="snowfund.css?v=9636954ebcc7" />
+    <link rel="stylesheet" href="snowfund.css?v=330b74668adb" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J4M4GLNV3K"></script>
     <script>
@@ -230,108 +230,63 @@
 </header>
 <!-- shared:header:end -->
     <main id="main-content">
-      <section class="fund-cover" data-snow-dark aria-labelledby="fund-title">
-        <div class="fund-branch fund-branch--left" aria-hidden="true"></div>
-        <div class="fund-branch fund-branch--right" aria-hidden="true"></div>
-        <div class="wrap">
+      <section class="rec-fv" data-snow-dark aria-labelledby="fund-title">
+        <video
+          class="rec-video"
+          src="media/snowfund/snow-fv.mp4"
+          poster="media/snowfund/snow-fv.jpg"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        ></video>
+        <div class="wrap rec-fv__in">
           <p class="crumb"><a href="./">トップ</a> ／ 雪募金</p>
-          <div class="fund-heading">
-            <p class="label">FOR THE SNOW. FOR THE FUTURE.</p>
-            <p class="fund-display" lang="en">A gift of snow.</p>
-            <h1 id="fund-title">雪募金のお願い</h1>
-          </div>
-          <div class="fundhero">
-            <div class="fund-collage">
-              <figure class="fund-photo">
-                <img
-                  src="img/optimized/m/fund_kids.4929ec47e4b3.webp"
-                  alt="雪原で雪あそびをする子どもたち"
-                  width="900"
-                  height="882"
-                  fetchpriority="high"
-                />
-                <figcaption>A snow day. A winter memory.</figcaption>
-              </figure>
-              <div class="fund-goal-note">
-                <span class="fund-goal-label">SNOW FUND</span>
-                <p class="fund__goal fund__goal--yen">
-                  <span>一口</span><b>¥10,000</b><small>から</small>
-                </p>
-                <span class="fund-goal-tax">（税込）</span>
-                <span class="fund-goal-caption">LET IT SNOW IN OUR TOWN</span>
-              </div>
-            </div>
-            <div class="fund-story">
-              <p class="label">SNOW FUND 2026</p>
-              <h2 class="h-sec">この冬、まちのお子さまに、<br />雪あそびを贈りませんか。</h2>
-              <p class="body">
-                12月19日・20日、MEGURO MARC
-                の夕陽公園に、北海道・沼田町から運ぶ天然雪で、2日間限定の雪の広場をご用意いたします。<br />このイベントは、協賛企業の皆さまと、皆さまからお寄せいただく雪募金に支えられています。<br />雪募金は一口1万円から。<br />いただいた雪募金は、イベントをより充実させるために活用させていただきます。
-              </p>
-              <p class="body fund-names-note">
-                ご希望の方のお名前（ニックネームでも構いません）を、このページに掲載させていただきます。
-              </p>
-              <a class="btn" href="https://square.link/u/0BWJTz8L" target="_blank" rel="noopener"
-                >雪募金に申し込む（一口1万円から）</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="fund-impact" aria-labelledby="fund-impact-title">
-        <div class="wrap">
-          <div class="fund-impact-heading">
-            <p class="label">YOUR GIFT, THEIR WINTER.</p>
-            <p class="fund-impact-display" aria-hidden="true">Let it snow.</p>
-          </div>
-          <div class="fund__pts">
-            <div>
-              <h2 id="fund-impact-title">
-                <span class="fund-unit">一口1万円から</span>
-              </h2>
-              <p>いただいた雪募金は、イベントをより充実させるために活用させていただきます。</p>
-            </div>
-            <div>
-              <h3>何口でも、お気持ちのままに</h3>
-              <p>ご家族の人数分、お友だちとご一緒に、職場の皆さまで。</p>
-            </div>
-          </div>
-          <div class="cap fund-notes">
-            <p><b>雪募金についてのご注意</b></p>
-            <ul>
-              <li>
-                雪募金は、THE SNOW CHRISTMAS 2026
-                をより充実させるために活用させていただく協賛金です。<br />公益法人などへの寄付ではございませんため、寄付金控除の対象とはなりません。<br />あらかじめご了承ください。
-              </li>
-              <li>一口1万円は税込の金額です。</li>
-            </ul>
+          <div class="rec-fv__copy">
+            <p class="label">THE SNOW FUND — RECORD 2026</p>
+            <p class="rec-fv__display">雪に触れる冬を、<br />子どもたちへ。</p>
+            <h1 id="fund-title"><span>MEGURO MARCの</span><span>雪のこと。</span></h1>
+            <p class="rec-fv__lead">
+              北海道・沼田町の天然の雪が、約930kmの旅をして、目黒にやってきます。<br />12月19日・20日の2日間だけ、夕陽公園が雪の広場になります。
+            </p>
           </div>
         </div>
       </section>
       <section class="fund-journey" aria-labelledby="fund-journey-title">
         <div class="wrap">
           <div class="fund-journey-heading">
+            <p class="label">THE JOURNEY</p>
             <h2 class="h-sec" id="fund-journey-title">雪が、MEGURO MARC に届くまで</h2>
-            <p class="lead">
-              北海道・沼田町の天然雪を、貨物列車とトラックを乗り継いで、MEGURO MARC
-              までお運びいたします。
-            </p>
           </div>
-          <ol class="journey-route" aria-label="雪の道のり">
-            <li>
-              <span class="journey-en" lang="en">NUMATA, HOKKAIDO</span><b>北海道・沼田町</b>
-              <p class="journey-note"></p>
-            </li>
-            <li>
-              <span class="journey-en" lang="en">TOKYO STATION</span><b>東京駅</b>
-              <p class="journey-note"></p>
-            </li>
-            <li>
-              <span class="journey-en" lang="en">MEGURO MARC</span><b>MEGURO MARC・夕陽公園</b>
-              <p class="journey-note"></p>
-            </li>
-          </ol>
-          <p class="journey-distance">約930km<small>（沼田町から目黒まで・直線距離）</small></p>
+          <div class="rec-map">
+            <figure class="rec-map__fig">
+              <img
+                src="media/snowfund/japan-route.svg"
+                alt="北海道・沼田町から、東京・MEGURO MARCまでの道のりを示した日本地図"
+                width="305"
+                height="332"
+              />
+              <span class="rec-map__pin rec-map__pin--from" style="left: 75.7%; top: 12.6%"
+                >北海道・沼田町</span
+              >
+              <span class="rec-map__pin rec-map__pin--to" style="left: 63.2%; top: 66.7%"
+                >MEGURO MARC</span
+              >
+              <figcaption>地図データ：Natural Earth</figcaption>
+            </figure>
+            <div class="rec-map__text">
+              <p class="label">FROM NUMATA TO MEGURO</p>
+              <p class="rec-map__km">約930<small>km</small></p>
+              <p class="rec-map__km-note">沼田町から目黒まで・直線距離</p>
+              <ol class="rec-map__route">
+                <li><b>北海道・沼田町</b><span>雪をあつめる</span></li>
+                <li><b>東京駅</b><span>貨物列車で、本州へ</span></li>
+                <li><b>MEGURO MARC・夕陽公園</b><span>トラックで、まちの真ん中へ</span></li>
+              </ol>
+              <p class="rec-map__note">沼田町は、北海道の中央部、旭川の西にある雪深いまちです。</p>
+            </div>
+          </div>
           <div class="journey-town">
             <div class="journey-photos">
               <img
@@ -367,138 +322,246 @@
               <p class="journey-credit">写真提供：北海道沼田町</p>
             </div>
           </div>
-          <ol class="journey-steps">
-            <li>
-              <i class="journey-icon"
-                ><svg viewBox="0 0 48 48" aria-hidden="true">
-                  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-                    <path d="M24 6v36M8.4 15l31.2 18M8.4 33l31.2-18" />
-                    <path
-                      d="M24 11l-4-4M24 11l4-4M24 37l-4 4M24 37l4 4M12.8 17.5l-5.4 1.5M12.8 17.5l-1.4-5.4M35.2 30.5l5.4-1.5M35.2 30.5l1.4 5.4M12.8 30.5l-1.4 5.4M12.8 30.5l-5.4-1.5M35.2 17.5l1.4-5.4M35.2 17.5l5.4 1.5"
-                    />
-                  </g></svg></i
-              ><span>01</span><b>雪をあつめる</b>
-              <p>冬じゅう雪が降り積もる、北海道・沼田町。町のご協力で、天然の雪をご用意します。</p>
-            </li>
-            <li>
-              <i class="journey-icon"
-                ><svg viewBox="0 0 48 48" aria-hidden="true">
-                  <g
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="6" y="14" width="22" height="18" rx="2" />
-                    <rect x="28" y="20" width="14" height="12" rx="2" />
-                    <path d="M10 19h14M10 24h14M31 24h8" />
-                    <circle cx="12" cy="36" r="3" />
-                    <circle cx="22" cy="36" r="3" />
-                    <circle cx="35" cy="36" r="3" />
-                    <path d="M3 41h42" />
-                  </g></svg></i
-              ><span>02</span><b>冷たいまま運ぶ</b>
-              <p>
-                とけないよう冷たさを保ったまま、貨物列車とトラックを乗り継いで約930km。北のまちから、目黒へ。
-              </p>
-            </li>
-            <li>
-              <i class="journey-icon"
-                ><svg viewBox="0 0 48 48" aria-hidden="true">
-                  <g
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M4 38c6-8 12-10 20-10s14 2 20 10z" />
-                    <path d="M30 8l-6 18M27 26l-3 4-3-4" />
-                    <path d="M8 14h.01M16 8h.01M38 14h.01M42 24h.01M6 26h.01" />
-                  </g></svg></i
-              ><span>03</span><b>広場をつくる</b>
-              <p>開催前日の12月18日、夕陽公園に雪を広げ、まちの真ん中に雪の広場をつくります。</p>
-            </li>
-            <li>
-              <i class="journey-icon"
-                ><svg viewBox="0 0 48 48" aria-hidden="true">
-                  <g
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="24" cy="15" r="6" />
-                    <circle cx="24" cy="32" r="10" />
-                    <path d="M14 28l-7-5M34 28l7-5M22 14h.01M26 14h.01" />
-                    <path d="M4 43h40" />
-                  </g></svg></i
-              ><span>04</span><b>雪であそぶ</b>
-              <p>
-                12月19日・20日の2日間。寝転んだり、雪玉をつくったり。お子さまが思いきり雪であそびます。
-              </p>
-            </li>
-          </ol>
+          <figure class="rec-tv">
+            <div class="rec-tv__frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/KKS2O495AAc?start=166&amp;rel=0&amp;playsinline=1"
+                title="北海道文化放送でご紹介いただきました（2:46から再生）"
+                loading="lazy"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <figcaption>
+              <a href="https://youtu.be/KKS2O495AAc?t=166" target="_blank" rel="noopener"
+                >北海道文化放送でご紹介いただきました →</a
+              >
+            </figcaption>
+          </figure>
+          <div class="rec-film">
+            <figure class="rec-clip">
+              <video
+                class="rec-video"
+                src="media/snowfund/snow-collect.mp4"
+                poster="media/snowfund/snow-collect.jpg"
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-label="沼田町で、重機で雪をすくって大きな袋に詰めているところ"
+              ></video>
+              <figcaption>
+                <span>01</span><b>雪をあつめる</b>
+                <p>沼田町に積もった天然の雪を重機ですくい、大きな袋にひとつずつ詰めていきます。</p>
+              </figcaption>
+            </figure>
+            <figure class="rec-clip rec-clip--rev">
+              <video
+                class="rec-video"
+                src="media/snowfund/snow-carry.mp4"
+                poster="media/snowfund/snow-carry.jpg"
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-label="雪を詰めた袋を、コンテナに積み込んでいるところ"
+              ></video>
+              <figcaption>
+                <span>02</span><b>冷たいまま、運ぶ</b>
+                <p>
+                  袋をコンテナに積み込み、貨物列車とトラックを乗り継いで約930km。とけないよう、冷たいまま目黒へ。
+                </p>
+              </figcaption>
+            </figure>
+            <div class="rec-snaps">
+              <figure>
+                <img
+                  src="media/snowfund/bags.jpg"
+                  alt="雪を詰めて並べた袋と、重機"
+                  width="960"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption lang="en">Ready to go.</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="media/snowfund/container.jpg"
+                  alt="雪の袋を積み込んだコンテナ"
+                  width="960"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption lang="en">To Meguro.</figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
       </section>
-      <section class="fund-flow" aria-labelledby="fund-flow-title">
+      <section class="fund-flow" aria-labelledby="fund-thanks-title">
         <div class="wrap">
-          <div class="fund-flow-heading">
-            <p class="label">HOW TO GIVE</p>
-            <p class="fund-section-display" lang="en">Five little steps.</p>
-            <h2 class="h-sec" id="fund-flow-title">雪募金の流れ</h2>
-            <p class="lead">
-              スマートフォンからお申し込みいただけます。<br />一口1万円で、口数はご自由にお選びいただけます。
+          <div class="rec-sponsors" aria-labelledby="fund-sponsors-title">
+            <p class="label">Sponsors &amp; Partners</p>
+            <h2 class="h-sec rec-sponsors__title" id="fund-sponsors-title">
+              この雪を、一緒に降らせてくださった皆さま
+            </h2>
+            <h2 class="h-sec">協賛</h2>
+            <ul class="logos">
+              <li>
+                <img
+                  style="--logo-h: 35px"
+                  src="img/optimized/logo/nomura_re_mark.92e91216ea5a.webp"
+                  alt="野村不動産"
+                  width="1320"
+                  height="233"
+                  loading="lazy"
+                  decoding="async"
+                /><!-- ロゴ：野村不動産 横川様より受領（Mark_J_NF_yoko_1_color_msg_a.ai・2026-11-12）上のグループメッセージは外して使用 -->
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 57px"
+                  src="img/logo/jre_toshikaihatsu.webp"
+                  alt="ジェイアール東日本都市開発"
+                  width="599"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 52px"
+                  src="img/logo/jebl.webp"
+                  alt="JR東日本ビルディング"
+                  width="479"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 41px"
+                  src="img/logo/bookoff.webp"
+                  alt="ブックオフ"
+                  width="718"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 44px"
+                  src="img/logo/kiraboshi.webp"
+                  alt="きらぼし銀行"
+                  width="832"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 61px"
+                  src="img/logo/nipponpaint.webp"
+                  alt="日本ペイント"
+                  width="362"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 45px"
+                  src="img/logo/coopdeli.webp"
+                  alt="生活協同組合コープみらい（コープデリ）"
+                  width="736"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 40px"
+                  src="img/logo/palsystem.webp"
+                  alt="生活協同組合パルシステム東京"
+                  width="877"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 62px"
+                  src="img/logo/macore.webp"
+                  alt="Total Condition Salon Macore"
+                  width="368"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li>
+                <img
+                  style="--logo-h: 58px"
+                  src="img/logo/elitejapan.webp"
+                  alt="エリート・ジャパン"
+                  width="298"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                /><!-- ロゴ：Elite Japan_logo (1).ai（Drive・2026-12-14 共有）1ページ目の黒版 -->
+              </li>
+            </ul>
+            <h2 class="h-sec">プロジェクトパートナー</h2>
+            <ul class="logos logos--partner">
+              <li>
+                <img
+                  style="--logo-h: 39px"
+                  src="img/logo/peacsmind.webp"
+                  alt="PEACSMIND"
+                  width="838"
+                  height="200"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+            </ul>
+            <h2 class="h-sec">協力</h2>
+            <p class="sponsor-names">
+              <span class="nowrap">北海道沼田町</span>
+              <span class="nowrap">東急電鉄株式会社目黒駅</span>
+              <span class="nowrap">東日本旅客鉄道株式会社目黒駅</span>
+              <span class="nowrap">町会夕陽会</span>
+              <span class="nowrap">プラウドタワー目黒MARC管理組合</span>
+              <span class="nowrap">株式会社C3EC-CREATIONS</span>
+              <span class="nowrap">ホリデーアーチ合同会社</span>
+              <span class="nowrap">株式会社HOBOTORE</span>
+              <span class="nowrap">ヴィレッジ・セラーズ株式会社</span>
             </p>
-          </div>
-          <ol class="flow">
-            <li>
-              <span>01<small>〜12/20</small></span
-              ><b>お申し込みページへ</b>
-              <p>
-                このページ、またはまちのポスター・会場のQRコードから、お申し込みページへお進みください。
-              </p>
-            </li>
-            <li>
-              <span>02</span><b>お支払い</b>
-              <p>
-                口数をお選びいただき、クレジットカードでお支払いください（Squareの決済ページに移動いたします）。
-              </p>
-            </li>
-            <li>
-              <span>03</span><b>お名前のご入力（任意）</b>
-              <p>
-                このページに掲載するお名前をご入力ください。<br />ニックネームでも構いません。<br />空欄の場合は、掲載いたしません。
-              </p>
-            </li>
-            <li>
-              <span>04<small>週1回</small></span
-              ><b>このページにお名前を掲載</b>
-              <p>
-                お寄せいただいたお名前を、このページの「雪募金にご協力くださった皆さま」に順次掲載いたします。
-              </p>
-            </li>
-            <li>
-              <span>05<small>12/19・20</small></span
-              ><b>雪の広場でお楽しみください</b>
-              <p>皆さまと一緒に積もらせた雪の上で、思いきりお楽しみください。</p>
-            </li>
-          </ol>
-          <p class="cap">
-            お申し込みは12月20日まで受け付けております。<br />会期中は、会場でもお申し込みいただけます。
-          </p>
-          <div class="fund-flow-action">
-            <a class="btn" href="https://square.link/u/0BWJTz8L" target="_blank" rel="noopener"
-              >雪募金に申し込む（一口1万円から）</a
-            >
+            <p class="cap">この雪は、まちの企業と、みなさんの雪募金で降っています。</p>
           </div>
           <div class="names fund-thanks" id="donor-names">
             <p class="label">Thank you so much</p>
-            <h2 class="h-sec">雪募金にご協力くださった皆さま</h2>
+            <h2 class="h-sec" id="fund-thanks-title">雪募金にご協力くださった皆さま</h2>
             <p class="fund-thanks-lead">
-              あたたかいお気持ちを、本当にありがとうございます。<br />いただいた雪募金は、イベントをより充実させるために大切に活用させていただきます。
+              あたたかいお気持ちを、本当にありがとうございます。<br />皆さまと一緒に、この雪を目黒まで運びました。
             </p>
             <ul class="fund-thanks-list">
               <!-- 週1回まとめて更新 -->
@@ -507,9 +570,52 @@
               <li><span aria-hidden="true">❄</span>K・K さま</li>
               <li><span aria-hidden="true">❄</span>マークおじさん さま</li>
             </ul>
-            <p class="fund-thanks-foot">
-              12月19日・20日、<br />雪の広場で皆さまをお待ちしております。
+          </div>
+        </div>
+      </section>
+      <section class="rec-next" data-snow-dark aria-labelledby="fund-next-title">
+        <video
+          class="rec-video"
+          src="media/snowfund/snow-field.mp4"
+          poster="media/snowfund/snow-field.jpg"
+          muted
+          loop
+          playsinline
+          preload="none"
+          aria-hidden="true"
+        ></video>
+        <div class="wrap">
+          <div class="rec-next__box">
+            <p class="label">FOR NEXT WINTER</p>
+            <h2 class="h-sec" id="fund-next-title">この雪を、来年も目黒へ。</h2>
+            <p class="body">
+              雪募金は一口1万円から。<br />いただいた雪募金は、この冬の雪の広場と、来年もまたこのまちに雪を届けるために、大切に活用させていただきます。
             </p>
+            <a class="btn" href="https://square.link/u/0BWJTz8L" target="_blank" rel="noopener"
+              >雪募金に申し込む（一口1万円から）</a
+            >
+            <ul class="rec-next__fine">
+              <li>クレジットカードで、Squareの決済ページからお支払いいただけます。</li>
+              <li>
+                お支払いのあとにご入力いただいたお名前（ニックネーム可・任意）を、このページに掲載いたします。
+              </li>
+              <li>
+                LINEやInstagramの中で開いてお支払いできない場合は、右上のメニューから「ブラウザで開く」を選んでお試しください。
+              </li>
+              <li>
+                お申し込みは12月20日まで受け付けております。会期中は、会場でもお申し込みいただけます。
+              </li>
+            </ul>
+            <div class="cap fund-notes">
+              <p><b>雪募金についてのご注意</b></p>
+              <ul>
+                <li>
+                  雪募金は、THE SNOW CHRISTMAS 2026
+                  をより充実させるために活用させていただく協賛金です。<br />公益法人などへの寄付ではございませんため、寄付金控除の対象とはなりません。<br />あらかじめご了承ください。
+                </li>
+                <li>一口1万円は税込の金額です。</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -610,5 +716,6 @@
     <script src="site-shell.js?v=fa2a79d9534a" defer></script>
     <script src="motion-state.js?v=c661e2a6b71f" defer></script>
     <script src="snow-atmosphere.js?v=19b66877198c" defer></script>
+    <script src="snowfund-video.js?v=4555e2a70861" defer></script>
   </body>
 </html>
