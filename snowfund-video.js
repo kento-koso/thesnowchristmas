@@ -58,3 +58,35 @@
   );
   observer.observe(map);
 })();
+
+/* Snow Fund live photos: media/snowfund/live/photos.json decides what appears (scripts/snowfund_photos.py adds to it). */
+(function () {
+  'use strict';
+  const slots = Array.from(document.querySelectorAll('[data-live]'));
+  if (!slots.length || !window.fetch) return;
+  fetch('media/snowfund/live/photos.json', { cache: 'no-cache' })
+    .then((response) => (response.ok ? response.json() : {}))
+    .then((data) => {
+      for (const slot of slots) {
+        const photos = Array.isArray(data[slot.dataset.live]) ? data[slot.dataset.live] : [];
+        if (!photos.length) continue;
+        const box = slot.querySelector('.rec-live__photos, .rec-days__grid');
+        for (const photo of photos) {
+          const figure = document.createElement('figure');
+          const img = document.createElement('img');
+          img.src = 'media/snowfund/live/' + photo.src;
+          img.alt = photo.alt || '';
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          if (photo.width && photo.height) {
+            img.width = photo.width;
+            img.height = photo.height;
+          }
+          figure.appendChild(img);
+          box.appendChild(figure);
+        }
+        slot.hidden = false;
+      }
+    })
+    .catch(() => {});
+})();
