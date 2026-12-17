@@ -1510,3 +1510,35 @@
     font-size: 15px;
   }
 }
+.rec-next__alert {
+  margin: 0 0 20px;
+  padding: 14px 16px 14px 46px;
+  position: relative;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #174767;
+  background: #e6f0f7;
+  border: 1px solid #9fb9cc;
+  border-radius: 6px;
+}
+.rec-next__alert:before {
+  content: '!';
+  position: absolute;
+  left: 14px;
+  top: 15px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #174767;
+  color: #fff;
+  font: 700 13px/20px var(--f-en, sans-serif);
+  text-align: center;
+}
+.rec-next__alert b {
+  display: block;
+  font-size: 14px;
+}
+.rec-next__box .h-sec span {
+  display: inline-block;
+}
