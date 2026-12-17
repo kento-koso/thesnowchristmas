@@ -30,3 +30,31 @@
   document.addEventListener('snow-motion-change', () => videos.forEach(update));
   document.addEventListener('visibilitychange', () => videos.forEach(update));
 })();
+
+/* Snow Fund map: draw the route from Numata to MEGURO MARC once it comes into view. */
+(function () {
+  'use strict';
+  const map = document.querySelector('.rec-map');
+  if (!map) return;
+  const run = document.getElementById('rec-run');
+  const stopped = () => Boolean(window.SnowMotion && window.SnowMotion.paused);
+  function draw() {
+    if (stopped() || !run || typeof run.beginElement !== 'function') {
+      map.classList.add('is-static', 'is-drawn');
+      return;
+    }
+    map.classList.add('is-drawn', 'is-running');
+    run.beginElement();
+    window.setTimeout(() => map.classList.remove('is-running'), 2500);
+  }
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        observer.disconnect();
+        draw();
+      }
+    },
+    { threshold: 0.45 }
+  );
+  observer.observe(map);
+})();
