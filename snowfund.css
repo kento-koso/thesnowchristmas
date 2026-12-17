@@ -1542,3 +1542,31 @@
 .rec-next__box .h-sec span {
   display: inline-block;
 }
+.rec-fv h1 {
+  font-size: clamp(19px, 2.4vw, 28px);
+}
+.rec-lead {
+  max-width: 720px;
+  margin: 18px auto 0;
+  font-size: 14px;
+  line-height: 2.1;
+  color: #2b4a63;
+}
+.rec-lead span {
+  display: inline-block;
+}
+.winter-fund .h-sec,
+.winter-fund h1,
+.rec-fv__display,
+.rec-clip figcaption p,
+.rec-map__note,
+.rec-next__box .body,
+.fund-thanks-lead {
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+@media (max-width: 760px) {
+  .rec-lead {
+    font-size: 13px;
+  }
+}
