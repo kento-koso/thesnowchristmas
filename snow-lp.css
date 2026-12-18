@@ -3329,3 +3329,10 @@
     font-size: 12px;
   }
 }
+
+/* 満員御礼の札（予約ボタンの代わり。押せない） */
+.btn.is-full {
+  pointer-events: none;
+  cursor: default;
+  letter-spacing: 0.2em;
+}
