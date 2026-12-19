@@ -45,6 +45,8 @@
     var eased = p * p * (3 - 2 * p);
     hero.style.setProperty('--hero-copy-opacity', String(Math.max(0, 1 - p * 5)));
     var y = startTop + (endTop - startTop) * eased;
+    // KVより上に要素（重要なお知らせ等）があるときは、その分だけKVと一緒に下げる
+    y += Math.max(0, stageTop - window.scrollY);
     var scale = 1 + (endWidth / startWidth - 1) * eased;
     logo.style.transform = 'translate3d(0,' + y + 'px,0) scale(' + scale + ')';
     var reveal = Math.max(0, (eased - 0.65) / 0.35);
