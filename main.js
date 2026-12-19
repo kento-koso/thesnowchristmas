@@ -127,3 +127,28 @@
     else copy(text + url, share);
   });
 })();
+
+/* 重要なお知らせ（12/20）：スクロールしたら画面の右下に寄せて付いてくる。終わったら丸ごと削除 */
+(function () {
+  'use strict';
+  var alertBox = document.getElementById('alert-1220');
+  if (!alertBox) return;
+  var slot = alertBox.parentNode;
+  var raf = 0;
+  function update() {
+    raf = 0;
+    var dock = window.scrollY > 120;
+    if (dock === alertBox.classList.contains('is-docked')) return;
+    // KVはフェード・変形するので、寄せるときはbody直下へ移して画面に固定する
+    (dock ? document.body : slot).appendChild(alertBox);
+    alertBox.classList.toggle('is-docked', dock);
+  }
+  window.addEventListener(
+    'scroll',
+    function () {
+      if (!raf) raf = requestAnimationFrame(update);
+    },
+    { passive: true }
+  );
+  update();
+})();
