@@ -6,7 +6,7 @@
     <title>お知らせ｜{{event.title}} {{event.year}}</title>
     <meta
       name="description"
-      content="{{event.title}} {{event.year}} のお知らせ。時間割・出店者・当日の開催状況など。"
+      content="{{event.title}} {{event.year}} のお知らせ。テレビでのご紹介や、開催までの記録。"
     />
     <meta name="theme-color" content="#1a4472" />
     <link rel="icon" href="favicon.ico" sizes="any" />
@@ -19,7 +19,7 @@
     <meta property="og:title" content="お知らせ｜{{event.title}} {{event.year}}" />
     <meta
       property="og:description"
-      content="{{event.title}} {{event.year}} のお知らせ。時間割・出店者・当日の開催状況など。"
+      content="{{event.title}} {{event.year}} のお知らせ。テレビでのご紹介や、開催までの記録。"
     />
     <meta property="og:url" content="{{event.url}}news.html" />
     <meta property="og:image" content="{{event.url}}img/ogp.jpg" />
@@ -73,6 +73,13 @@
         <div class="wrap">
           <!-- 新しいものを上に足す。トップの「お知らせの帯」も合わせて更新する -->
           <ul class="newslist">
+            <li>
+              <time>{{event.year}}.12.25</time>
+              <p>
+                {{event.title}} {{event.year}}
+                は終了いたしました。ご来場くださった皆さま、支えてくださった皆さま、ありがとうございました。
+              </p>
+            </li>
             <li>
               <time>2026.12.21</time>
               <p>

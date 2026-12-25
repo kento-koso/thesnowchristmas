@@ -6,7 +6,7 @@
     <title>{{event.title}} {{event.year}}｜雪が降る。この街に。｜{{event.venue}}</title>
     <meta
       name="description"
-      content="{{event.dateJapanese}}、{{event.venue}}（品川区西五反田）に、北海道・沼田町の天然雪で2日間だけの雪の広場ができます。金・銀メダリストのトークショー、クリスマスマーケット、アートワークショップも。入場無料。"
+      content="{{event.title}} {{event.year}} は終了しました。{{event.venue}}（品川区西五反田）へお越しくださった皆さま、支えてくださった皆さま、ありがとうございました。当日の写真とプログラムの記録を掲載しています。"
     />
     <link rel="canonical" href="{{event.url}}" />
     <meta name="robots" content="max-image-preview:large" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="{{event.title}} {{event.year}}｜雪が降る。この街に。" />
     <meta
       property="og:description"
-      content="{{event.year}}.{{event.startLabel}} {{event.startWeekday}} – {{event.lastDay}} {{event.lastWeekday}} 11:00–19:00／{{event.venue}}（品川区西五反田）／入場無料"
+      content="ご来場くださった皆さま、支えてくださった皆さま、ありがとうございました。当日の写真とプログラムの記録を掲載しています。"
     />
     <meta property="og:url" content="{{event.url}}" />
     <meta property="og:image" content="{{event.url}}img/ogp.jpg" />
@@ -99,13 +99,6 @@
             "eventStatus": "https://schema.org/EventScheduled",
             "isAccessibleForFree": true,
             "inLanguage": "ja",
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "JPY",
-              "availability": "https://schema.org/InStock",
-              "url": "{{event.url}}"
-            },
             "location": {
               "@type": "Place",
               "name": "{{event.venue}}",
@@ -124,44 +117,6 @@
               "url": "{{event.url}}",
               "email": "{{event.contactEmail}}"
             }
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "{{event.url}}#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "入場料はかかりますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "入場は無料です。マーケット・キッチンカー・カフェでのお買いものは、各店でお支払いください。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "雪あそびに持っていくものは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "天然雪で衣服や靴が濡れることがあります。防寒着・防水の手袋・長靴や滑りにくい靴・タオル・着替えがあると安心です。ソリ・スコップは会場で無料で貸し出します。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "雪の広場はいつ開いていますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "12月19日（土）・20日（日）の11:00〜16:00です。整理券による入れ替え制（各回20分・定員20名）で、小学生以下のお子様が対象です。整理券は各日10:30から夕陽公園内の雪遊びエリア受付で配布します。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "クリスマスツリーはいつ見られますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "{{event.venue}} の中央に立ちます。夜は灯りがともります。期間は決まり次第お知らせします。"
-                }
-              }
-            ]
           }
         ]
       }
@@ -308,58 +263,12 @@
               ><span>（{{event.shortAddress}}）</span>
             </p>
             <div class="hero-action">
-              <a class="hero-link" href="#enjoy"
+              <a class="hero-link" href="#memories"
                 ><i class="hero-link__crystal" aria-hidden="true"></i
                 ><span class="hero-link__label"
-                  ><small aria-hidden="true">EXPLORE THE SNOW</small
-                  >イベントの楽しみかたを見る</span
+                  ><small aria-hidden="true">LOOK BACK ON THE SNOW</small>開催写真を見る</span
                 ><span class="hero-link__arrow" aria-hidden="true">↓</span></a
               >
-              <!-- 重要なお知らせ（12/20）：終わったら丸ごと削除 -->
-              <div class="alert-1220-slot">
-                <details class="alert-1220" id="alert-1220">
-                  <summary class="alert-1220__sum">
-                    <span class="alert-1220__tag">重要</span>
-                    <span class="alert-1220__h"
-                      >12/20（日）一部中止・場所変更<span class="alert-1220__opt"
-                        >のお知らせ</span
-                      ></span
-                    >
-                    <span class="alert-1220__more" aria-hidden="true">＋</span>
-                  </summary>
-                  <div class="alert-1220__detail">
-                    <p>
-                      明日12月20日（日）は、天候不良が予想されるため、ご来場の皆さまの安全を考慮し、一部プログラムの中止および開催場所の変更を決定いたしました。
-                    </p>
-                    <p class="alert-1220__label">■ 中止プログラム</p>
-                    <ul>
-                      <li>雪の広場</li>
-                      <li>JAZZ LIVE（ジャズライブ）</li>
-                    </ul>
-                    <p class="alert-1220__label">■ 開催場所変更プログラム</p>
-                    <ul>
-                      <li>お笑いライブ</li>
-                      <li>クリスマス抽選会</li>
-                    </ul>
-                    <p>上記2つのプログラムは、屋内に場所を変更して実施いたします。</p>
-                    <p>
-                      雪遊びやジャズライブを楽しみにしてくださっていた皆さまには、大変申し訳ございませんが、何卒ご理解賜りますようお願い申し上げます。
-                    </p>
-                    <p>
-                      なお、その他のプログラムにつきましても、天候や会場の状況により、変更・中止となる場合がございます。
-                    </p>
-                    <p>
-                      最新の開催情報は、<a
-                        href="https://www.instagram.com/thesnowchristmas/"
-                        target="_blank"
-                        rel="noopener"
-                        >公式Instagram</a
-                      >にて随時お知らせいたします。
-                    </p>
-                    <p>皆さまのご来場を心よりお待ちしております。</p>
-                  </div>
-                </details>
-              </div>
             </div>
           </div>
           <div class="hero-seal">
@@ -401,33 +310,6 @@
                 <small>{{event.startWeekday}}</small><i aria-hidden="true">—</i>{{event.lastLabel}}
                 <small>{{event.lastWeekday}}</small> 11:00–19:00
               </p>
-              <details class="intro-calendar">
-                <summary>
-                  <svg
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  >
-                    <rect x="3.5" y="5.5" width="17" height="15" rx="1.5" />
-                    <path d="M7.5 3v5m9-5v5M4 10h16m-12 4h3m2 0h3m-8 3h3" /></svg
-                  >カレンダーに予定を入れる<span class="intro-calendar-toggle" aria-hidden="true"
-                    >＋</span
-                  >
-                </summary>
-                <div class="intro-calendar-options">
-                  <a href="#plan" data-calendar="google" target="_blank" rel="noopener"
-                    >Googleカレンダーに入れる<span aria-hidden="true">↗</span></a
-                  >
-                  <a
-                    href="#plan"
-                    data-calendar="apple"
-                    download="thesnowchristmas{{event.year}}.ics"
-                    >iPhone・Macのカレンダーに入れる<span aria-hidden="true">↓</span></a
-                  >
-                </div>
-              </details>
             </div>
           </div>
           <div class="memory-collage" aria-label="冬の楽しみのイメージ写真">
@@ -460,6 +342,220 @@
         <div class="winter-bank" aria-hidden="true"></div>
       </section>
 
+      <!-- ========== 当日のようす ========== -->
+      <section class="memories paper" id="memories" aria-labelledby="memories-h">
+        <div class="wrap">
+          <p class="label">Thank you</p>
+          <h2 class="section-display section-display--ja" id="memories-h">開催写真</h2>
+          <p class="memories__lead">
+            {{event.title}} {{event.year}} は終了いたしました。<br />ご来場くださった皆さま、支えてくださった皆さま、ありがとうございました。
+          </p>
+        </div>
+        <div
+          class="memories__flow"
+          id="memories-flow"
+          role="region"
+          aria-label="開催写真（横にスクロールできます）"
+          tabindex="0"
+        >
+          <ul class="memories__track">
+            <li>
+              <img
+                src="img/thanks/dsc02013.webp"
+                alt="雪山でソリ遊びを楽しむ人たち"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01346.webp"
+                alt="バケツに雪をつめる子どもの後ろ姿"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02049.webp"
+                alt="雪の広場に積まれた雪玉"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01501.webp"
+                alt="クリスマスツリーのそばで開かれたジャズライブ"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02079.webp"
+                alt="ソリで滑っていく子どもの後ろ姿"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01353.webp"
+                alt="手袋で雪をかためる手元"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02300.webp"
+                alt="大勢の観客に囲まれたキッズダンス"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02056.webp"
+                alt="雪の上で遊ぶふたりの子ども"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01314.webp"
+                alt="広場に並ぶ赤いキッチンカーと黄色いバス"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02215.webp"
+                alt="雪の上を手をつないで歩く親子"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01452.webp"
+                alt="雪の上に立つ、おそろいの長靴"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01844.webp"
+                alt="赤いカーペットを敷いたキッズランウェイ"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01450.webp"
+                alt="しゃがんで雪玉をつくる子どもたち"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02459.webp"
+                alt="ワークショップの絵の具"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02022.webp"
+                alt="青いソリで雪山を滑る子ども"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc01997.webp"
+                alt="和紙のドレスに筆を入れるライブペイント"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02004.webp"
+                alt="雪の広場で遊ぶ家族連れ"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02364.webp"
+                alt="足もとを照らす行灯"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+            <li>
+              <img
+                src="img/thanks/dsc02336.webp"
+                alt="夜の会場に灯るクリスマスツリー"
+                loading="lazy"
+                width="1050"
+                height="700"
+                decoding="async"
+              />
+            </li>
+          </ul>
+        </div>
+        <div class="wrap">
+          <a class="btn" href="news.html">テレビで紹介された映像を見る</a>
+        </div>
+      </section>
+
       <!-- ========== {{event.title}} の楽しみかた ========== -->
       <section class="enjoy blue-paper" id="enjoy" aria-labelledby="enjoy-h">
         <div class="winter-branch winter-branch--left" aria-hidden="true"></div>
@@ -470,8 +566,11 @@
         <div class="wrap program-heading">
           <p class="label">Find your winter favorites</p>
           <h2 class="section-display section-display--ja" id="enjoy-h">
-            <span class="nowrap">{{event.title}}</span> <span class="nowrap">の楽しみかた</span>
+            <span class="nowrap">{{event.year}}年の</span><span class="nowrap">プログラム</span>
           </h2>
+          <p class="program-note">
+            開催前にご案内した内容を、記録として残しています。<br />12月20日（日）の雪の広場とジャズライブは、天候のため中止しました。
+          </p>
           <nav class="program-nav" aria-label="プログラム">
             <a href="#snowpark">01 雪あそび</a><a href="#talk">02 トーク</a
             ><a href="#market">03 マーケット</a><a href="#cafe">04 カフェ</a
@@ -503,7 +602,7 @@
               </h3>
               <p class="way__en">Play Snow Park｜雪の広場</p>
               <p class="body">
-                都会のまんなかで、雪だるまをつくる。<br />北海道・沼田町から天然雪を運び、{{event.venue}}の夕陽公園に2日間だけの雪の広場ができます。<br />子どもたちが雪遊びや、冬のたからもの探しを楽しめる特設エリアです。<br />安全にお楽しみいただけるよう、整理券による入れ替え制（各回20分・20名）で実施します。
+                都会のまんなかで、雪だるまをつくる。<br />北海道・沼田町から天然雪を運び、{{event.venue}}の夕陽公園に雪の広場をつくりました。<br />子どもたちが雪遊びや、冬のたからもの探しを楽しめる特設エリアです。<br />安全にお楽しみいただけるよう、整理券による入れ替え制（各回20分・20名）で実施します。
               </p>
               <p class="body">
                 沼田町は、冬に多くの雪が降り積もるまちです。<br />雪の冷たさを農産物の貯蔵に生かすなど、雪を地域の資源として使ってきました。<br />その雪を東京へ届けることで、雪国の自然と暮らしに目を向けるきっかけをつくります。
@@ -579,100 +678,14 @@
                 ><span>11:00–16:00</span><span>夕陽公園</span><span>小学生以下</span
                 ><span>整理券制</span><span>無料</span>
               </p>
-              <button
-                type="button"
-                class="snowguide-open"
-                aria-haspopup="dialog"
-                aria-controls="snowguide-dialog"
-              >
-                <span>雪のあそびエリア ご参加ガイド</span><i aria-hidden="true">→</i>
-              </button>
               <a class="fundlink" href="snowfund.html">
-                <b>雪募金のお願い</b>
+                <b>雪募金へのご協力、ありがとうございました</b>
                 <span
-                  >雪募金は一口1万円から。いただいた雪募金は、イベントをより充実させるために活用させていただきます。</span
+                  >沼田町の雪が目黒に届くまでの記録と、ご協力くださった皆さまのお名前を掲載しています。</span
                 >
                 <i aria-hidden="true">→</i>
               </a>
             </div>
-            <dialog
-              class="snowguide-dialog"
-              id="snowguide-dialog"
-              aria-labelledby="snowguide-dialog-h"
-            >
-              <button type="button" class="snowguide-close" aria-label="閉じる">
-                <span aria-hidden="true">×</span>
-              </button>
-              <p class="snowguide-dialog__eyebrow">PLAY SNOW PARK / GUIDE</p>
-              <h2 id="snowguide-dialog-h">雪のあそびエリア ご参加ガイド</h2>
-              <div class="snowguide__body">
-                <h4>開催概要</h4>
-                <dl>
-                  <dt>開催日</dt>
-                  <dd>12/19（土）・12/20（日）</dd>
-                  <dt>開催時間</dt>
-                  <dd>11:00〜16:00</dd>
-                  <dt>会場</dt>
-                  <dd>夕陽公園</dd>
-                  <dt>体験時間</dt>
-                  <dd>各回20分（入れ替え制）</dd>
-                  <dt>定員</dt>
-                  <dd>各回20名（お子様の人数）</dd>
-                  <dt>対象</dt>
-                  <dd>小学生以下のお子様</dd>
-                  <dt>参加費</dt>
-                  <dd>無料</dd>
-                </dl>
-                <h4>整理券の配布について</h4>
-                <dl>
-                  <dt>配布開始</dt>
-                  <dd>各日10:30〜</dd>
-                  <dt>配布場所</dt>
-                  <dd>雪遊びエリア受付（夕陽公園内）</dd>
-                </dl>
-                <ul>
-                  <li>10:30より全時間帯分の整理券を配布します。</li>
-                  <li>空き状況に応じて、ご希望の時間帯をお選びいただけます。</li>
-                  <li>整理券は1家族につき1枚配布いたします。</li>
-                  <li>
-                    代表者の方が、参加されるお子様の人数を受付スタッフにお伝えのうえ、整理券をお受け取りください。
-                  </li>
-                  <li>整理券のお受け取りは代表者の方で問題ありません。</li>
-                  <li>付き添いの保護者の方の整理券は不要です。</li>
-                  <li>予定枚数に達し次第、配布終了となります。</li>
-                  <li>近隣の皆さまへの配慮のため、早朝からの待機はご遠慮ください。</li>
-                </ul>
-                <h4>ご参加について</h4>
-                <ul>
-                  <li>整理券1枚につき、受付時に申告された人数のお子様がご参加いただけます。</li>
-                  <li>保護者の方の付き添いが必須となります。</li>
-                  <li>付き添いの保護者は、お子様1名につき1名までご入場いただけます。</li>
-                  <li>乳幼児も保護者の方の付き添いのもと、ご参加いただけます。</li>
-                  <li>参加回数に制限はございませんが、ご参加の都度、整理券が必要となります。</li>
-                  <li>整理券は記載された時間帯のみ有効です。</li>
-                  <li>記載の時間を過ぎた場合、無効となる場合がございます。</li>
-                  <li>整理券を紛失された場合、再発行はできません。</li>
-                </ul>
-                <h4>服装・持ち物について</h4>
-                <p>
-                  天然雪を使用するため、衣服や靴が濡れる場合がございます。<br />暖かく、濡れてもよい服装でお越しください。
-                </p>
-                <p>
-                  おすすめの服装・持ち物：防寒着／防水性のある手袋／長靴や滑りにくい靴／タオル／着替えや替えの靴下<br />＊ソリ・スコップは会場で無料で貸し出します
-                </p>
-                <h4>ご参加にあたってのお願い</h4>
-                <ul>
-                  <li>会場ではスタッフの案内に従っていただきますようお願いいたします。</li>
-                  <li>
-                    雪遊びの特性上、転倒やけがの可能性がございます。保護者の方はお子様から目を離さず、十分にご注意ください。
-                  </li>
-                  <li>天候や運営状況により、実施内容の変更・中止となる場合がございます。</li>
-                  <li>
-                    会場内では写真・動画撮影を行い、公式HP・SNS等に掲載する場合がございます。あらかじめご了承ください。
-                  </li>
-                </ul>
-              </div>
-            </dialog>
           </article>
 
           <!-- 2 メダリストのトークショー -->
@@ -701,34 +714,15 @@
                   ><span class="way__more-close">閉じる</span><i aria-hidden="true">＋</i>
                 </summary>
                 <p class="body">
-                  2026年2月、ミラノ・コルティナ2026冬季オリンピックのスノーボード男子ビッグエアで、その言葉どおり金メダルを獲得しました。<br />今年はイベントアンバサダーとして、ふたたび目黒の会場に立ちます。
+                  2026年2月、ミラノ・コルティナ2026冬季オリンピックのスノーボード男子ビッグエアで、その言葉どおり金メダルを獲得しました。<br />今年はイベントアンバサダーとして、ふたたび目黒の会場に立ちました。
                 </p>
                 <p class="body">
-                  12月19日（土）は、同種目銀メダリストの木俣椋真選手、パラスノーボーダーの岡本圭司選手を加えた3名が、オリンピック・パラリンピックの舞台で見た景色や競技の魅力、夢に挑み続けることについて語ります。
+                  12月19日（土）は、同種目銀メダリストの木俣椋真選手、パラスノーボーダーの岡本圭司選手を加えた3名が、オリンピック・パラリンピックの舞台で見た景色や競技の魅力、夢に挑み続けることについて語りました。
                 </p>
               </details>
               <p class="tags">
                 <span>12.19 SAT 15:00–15:45</span><span>先着20組</span><span>STUDIO</span>
               </p>
-              <details class="ask">
-                <summary class="btn">参加のお申し込み</summary>
-                <div class="ask__panel">
-                  <p class="ask__lead">
-                    SPECIAL TALK SHOW「挑戦を支えるもの。」<br />12月19日（土）15:00〜15:45（トークショー30分／質疑応答・交流15分）<br />会場：MEGURO
-                    MARC内 STUDIO　定員：先着20組（お一人でも参加できます）
-                  </p>
-                  <a
-                    class="btn"
-                    href="https://docs.google.com/forms/d/149xfN8Ra2W1tc-FkkkL-SQ6PaJC8hp1W0sb-DsHBS5k/viewform"
-                    target="_blank"
-                    rel="noopener"
-                    >申し込む ↗</a
-                  >
-                  <p class="cap">
-                    先着順です。当日は開始10分前までにお越しください。選手に聞いてみたいことも、フォームで受け付けています。出演者は変更となる場合があります。
-                  </p>
-                </div>
-              </details>
             </div>
           </article>
 
@@ -1467,129 +1461,6 @@
         </p>
       </section>
 
-      <!-- ========== カレンダーに予定を入れる（クリックして現実とつなぐ） ========== -->
-      <section class="plan paper" id="plan" aria-labelledby="plan-h">
-        <div class="winter-branch winter-branch--left" aria-hidden="true"></div>
-        <div class="winter-branch winter-branch--right" aria-hidden="true"></div>
-        <div class="wrap plan-heading">
-          <p class="label">You’re invited</p>
-          <h2 class="section-display" id="plan-h">Save the date.</h2>
-          <p class="section-subtitle">予定に入れておく</p>
-        </div>
-        <div class="wrap plan__in">
-          <div class="date-collage">
-            <div
-              class="date-sheet"
-              role="img"
-              aria-label="{{event.year}}年{{event.month}}月のカレンダー。開催日は{{event.startDay}}日{{event.startWeekdayJapanese}}曜日と{{event.lastDay}}日{{event.lastWeekdayJapanese}}曜日。{{event.venue}}、入場無料。"
-            >
-              <div class="date-month">
-                <span>{{event.monthEnglish}}</span><span>{{event.year}}</span>
-              </div>
-              <div class="date-grid" aria-hidden="true">
-                <div class="date-weekday">FRIDAY</div>
-                <div class="date-weekday">SATURDAY</div>
-                <div class="date-weekday">SUNDAY</div>
-                <div class="date-cell date-muted"><span>11</span></div>
-                <div class="date-cell date-muted"><span>12</span></div>
-                <div class="date-cell date-muted"><span>13</span></div>
-                <div class="date-cell date-eve">
-                  <span>18</span><i>See you<br />in the snow!</i>
-                </div>
-                <div class="date-cell date-event">
-                  <b
-                    >{{event.startDay}}<svg viewBox="0 0 120 100">
-                      <path
-                        d="M99 17C65-6 15 9 8 46C-1 89 59 104 96 82C126 64 117 22 80 12"
-                      /></svg></b
-                  ><small>{{event.startWeekday}}</small>
-                </div>
-                <div class="date-cell date-event">
-                  <b
-                    >{{event.lastDay}}<svg viewBox="0 0 120 100">
-                      <path
-                        d="M99 17C65-6 15 9 8 46C-1 89 59 104 96 82C126 64 117 22 80 12"
-                      /></svg></b
-                  ><small>{{event.lastWeekday}}</small>
-                </div>
-                <div class="date-cell date-muted date-bottom"><span>25</span></div>
-                <div class="date-cell date-muted date-bottom"><span>26</span></div>
-                <div class="date-cell date-muted date-bottom"><span>27</span></div>
-                <div class="date-event-title">
-                  THE SNOW<br />CHRISTMAS<span>at {{event.venue}}</span>
-                </div>
-              </div>
-            </div>
-            <figure class="date-photo date-photo--snow">
-              <img
-                src="img/m/p1_last3.jpg"
-                alt="昨年の会場で雪遊びを楽しむ様子"
-                loading="lazy"
-                width="824"
-                height="368"
-                decoding="async"
-              />
-              <figcaption>A little winter magic.</figcaption>
-            </figure>
-            <figure class="date-photo date-photo--market">
-              <img
-                src="img/optimized/m/shops_market.ef33b5a90bd6.webp"
-                alt="あたたかな灯りのクリスマスマーケットのイメージ"
-                loading="lazy"
-                width="900"
-                height="900"
-                decoding="async"
-              />
-              <figcaption>Meet you at MARC.</figcaption>
-            </figure>
-            <div class="date-stamp">入場無料<span>FREE ENTRY</span></div>
-          </div>
-          <div class="plan__box">
-            <p class="date-invitation-label">LET’S MAKE A WINTER MEMORY</p>
-            <h3 class="date-invitation-title">
-              <span class="nowrap">カレンダーに入れて、</span><br /><span class="nowrap"
-                >あとは当日、</span
-              ><span class="nowrap">来るだけ。</span>
-            </h3>
-            <p class="opening-note">開場時間は11:00〜19:00です。</p>
-            <div class="plan__btns">
-              <a class="btn" href="#" id="calGoogle" target="_blank" rel="noopener"
-                >Googleカレンダーに入れる</a
-              >
-              <a class="btn" href="#" id="calApple" download="thesnowchristmas{{event.year}}.ics"
-                >iPhone・Macのカレンダーに入れる</a
-              >
-            </div>
-            <ul class="copylist">
-              <li>
-                <span>日時</span><b id="cpDate">{{event.dateJapanese}} 11:00〜19:00</b
-                ><button type="button" data-copy="cpDate">コピー</button>
-              </li>
-              <li>
-                <span>場所</span><b id="cpPlace">{{event.venue}} {{event.address}}</b
-                ><button type="button" data-copy="cpPlace">コピー</button>
-              </li>
-              <li>
-                <span>URL</span><b id="cpUrl">{{event.url}}</b
-                ><button type="button" data-copy="cpUrl">コピー</button>
-              </li>
-            </ul>
-            <div class="plan__next">
-              <p>次に</p>
-              <a
-                href="https://www.google.com/maps/dir/?api=1&amp;destination=MEGURO%20MARC%20%E5%93%81%E5%B7%9D%E5%8C%BA%E8%A5%BF%E4%BA%94%E5%8F%8D%E7%94%B03-3-2"
-                target="_blank"
-                rel="noopener"
-                >行き方を調べる →</a
-              >
-              <a href="#" id="share">家族や友だちに送る →</a>
-            </div>
-          </div>
-        </div>
-        <div class="winter-ground" aria-hidden="true"></div>
-        <div class="winter-bank" aria-hidden="true"></div>
-      </section>
-
       <section
         class="people-section"
         id="people"
@@ -1966,7 +1837,7 @@
               width="900"
               height="882"
               decoding="async"
-            /><b>雪募金</b><span>一口1万円から</span></a
+            /><b>雪募金</b><span>雪が目黒に届くまでの記録</span></a
           >
           <a href="news.html"
             ><img
@@ -1976,7 +1847,7 @@
               width="900"
               height="900"
               decoding="async"
-            /><b>お知らせ</b><span>時間割・当日の開催状況</span></a
+            /><b>お知らせ</b><span>テレビで紹介されました</span></a
           >
         </div>
       </section>
@@ -1987,11 +1858,9 @@
           <div class="ig__head">
             <p class="label">Instagram</p>
             <h2 class="section-display section-display--ja" id="ig-h">
-              <span class="nowrap">開催まで、</span><span class="nowrap">もうすこし。</span>
+              <span class="nowrap">この冬の、</span><span class="nowrap">思い出を。</span>
             </h2>
-            <p class="ig__lead">
-              準備のようすや当日のお知らせは、Instagramでいち早くお届けします。<br />フォローして、最新情報をチェックしてください。
-            </p>
+            <p class="ig__lead">開催までの日々を、Instagramに残しています。</p>
           </div>
           <div class="ig__card">
             <div class="ig__profile">
@@ -2085,52 +1954,6 @@
           </div>
         </div>
       </section>
-
-      <!-- ========== よくある質問 ========== -->
-      <section class="faq-sec" id="faq" aria-labelledby="faq-h">
-        <div class="winter-branch winter-branch--left" aria-hidden="true"></div>
-        <div class="winter-branch winter-branch--right" aria-hidden="true"></div>
-        <div class="wrap faq">
-          <p class="label">FAQ</p>
-          <h2 class="section-display" id="faq-h">Before you visit.</h2>
-          <p class="section-subtitle">よくある質問</p>
-          <details>
-            <summary>入場料はかかりますか？</summary>
-            <p>
-              入場は無料です。<br />マーケット・キッチンカー・カフェでのお買いものは、各店でお支払いください。
-            </p>
-          </details>
-          <details>
-            <summary>雪あそびに持っていくものは？</summary>
-            <p>
-              天然雪で衣服や靴が濡れることがあります。<br />防寒着・防水の手袋・長靴や滑りにくい靴・タオル・着替えがあると安心です。<br />ソリ・スコップは会場で無料で貸し出します。
-            </p>
-          </details>
-          <details>
-            <summary>雪の広場はいつ開いていますか？</summary>
-            <p>
-              {{event.dateWithoutYear}}の2日間、11:00〜16:00です。<br />整理券による入れ替え制（各回20分・定員20名）で、小学生以下のお子様が対象です。<br />整理券は各日10:30から、夕陽公園内の雪遊びエリア受付で全時間帯分を配布します（1家族1枚・保護者の付き添いが必要）。<br />くわしくは<a
-                href="#snowpark"
-                >雪の広場のご参加ガイド</a
-              >をご覧ください。
-            </p>
-          </details>
-          <details>
-            <summary>クリスマスツリーはいつ見られますか？</summary>
-            <p>
-              {{event.venue}} の中央に立ちます。<br />夜は灯りがともります。<br />期間は決まり次第お知らせします。
-            </p>
-          </details>
-          <details>
-            <summary>雨や雪の予報のときは？</summary>
-            <p>
-              開催の判断と、当日のお知らせの方法は、決まり次第「お知らせ」とInstagramでお伝えします。
-            </p>
-          </details>
-          <!-- TODO（11/6までに答えを決める）：予約の有無／混雑と入場制限／対象年齢と付き添い／ベビーカー・トイレ・授乳室／駐車場と駐輪場 -->
-        </div>
-        <div class="winter-bank" aria-hidden="true"></div>
-      </section>
     </main>
 
     <!-- ========== 一番下：もう一度メニュー＋SNS＋お問い合わせ ========== -->
@@ -2145,7 +1968,7 @@
     <script src="snow-logo.js" defer></script>
     <script src="snow-atmosphere.js" defer></script>
     <script src="site-shell.js" defer></script>
+    <script src="memories.js" defer></script>
     <script src="people.js" defer></script>
-    <script src="snowguide.js" defer></script>
   </body>
 </html>
