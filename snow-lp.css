@@ -3337,125 +3337,43 @@
   letter-spacing: 0.2em;
 }
 
-/* 重要なお知らせ（12/20 一部中止・場所変更）：KVの「楽しみかた」ボタンの下。終わったら丸ごと削除 */
-.alert-1220 {
-  position: relative;
-  z-index: 5;
-  display: block;
-  width: fit-content;
-  max-width: 100%;
-  margin: 12px auto 0;
-  text-align: left;
+/* 終了後：お礼と当日の写真 */
+.memories {
+  padding: clamp(56px, 8vw, 110px) 0;
+  text-align: center;
 }
-.alert-1220__sum {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 7px 14px;
-  background: #0d2c4880;
-  backdrop-filter: blur(3px);
-  border-bottom: 1px solid #b3cbd3;
-  color: #fff;
-  font-size: 13px;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  list-style: none;
+.memories__lead {
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 2;
 }
-.alert-1220__sum::-webkit-details-marker {
+.memories__flow {
+  margin: clamp(28px, 4vw, 48px) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.memories__flow::-webkit-scrollbar {
   display: none;
 }
-.alert-1220__tag {
-  flex: none;
-  background: var(--c-red);
-  color: #fff;
-  font-weight: 700;
-  font-size: 10px;
-  padding: 1px 7px;
-  border-radius: 3px;
-}
-.alert-1220__h {
-  font-weight: 700;
-}
-.alert-1220__more {
-  flex: none;
-  font-size: 15px;
-  transition: transform 0.2s;
-}
-.snow-lp:has(.alert-1220[open]) .travelling-logo {
-  opacity: 0;
-}
-.alert-1220[open] .alert-1220__more {
-  transform: rotate(45deg);
-}
-.alert-1220__detail {
-  position: absolute;
-  left: 50%;
-  bottom: calc(100% + 6px);
-  transform: translateX(-50%);
-  width: min(520px, 92vw);
-  max-height: 60vh;
-  overflow-y: auto;
-  padding: 6px 18px 16px;
-  background: #fff;
-  color: var(--c-ink);
-  border-bottom: 3px solid var(--c-red);
-  border-radius: var(--r-s, 10px);
-  box-shadow: 0 10px 30px #020c1966;
-  font-size: 13px;
-  line-height: 1.8;
-  letter-spacing: 0.02em;
-}
-.alert-1220__detail p,
-.alert-1220__detail ul {
-  margin-top: 10px;
-}
-.alert-1220__detail ul {
-  list-style: none;
-  margin-top: 2px;
-  font-weight: 700;
-}
-.alert-1220__detail li::before {
-  content: '・';
-}
-.alert-1220__label {
-  font-weight: 700;
-}
-.alert-1220__detail a {
-  color: var(--c-navy);
-  font-weight: 700;
-  text-decoration: underline;
-}
-@media (max-width: 760px) {
-  .alert-1220__sum {
-    font-size: 12px;
-    gap: 8px;
-    white-space: nowrap;
-  }
-  .alert-1220__opt {
-    display: none;
-  }
-}
-.alert-1220-slot {
-  min-height: 46px;
-}
-.alert-1220.is-docked {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 45;
+.memories__track {
+  display: flex;
+  width: max-content;
   margin: 0;
-  max-width: calc(100vw - 32px);
+  padding: 0;
+  list-style: none;
 }
-.alert-1220.is-docked .alert-1220__sum {
-  background: #0d2c48e6;
-  border-radius: 8px;
-  border-bottom: 0;
-  box-shadow: 0 6px 20px #020c1966;
+.memories__track li {
+  flex: none;
+  margin-right: clamp(12px, 1.6vw, 24px);
 }
-.alert-1220.is-docked .alert-1220__detail {
-  left: auto;
-  right: 0;
-  transform: none;
-  width: min(480px, calc(100vw - 32px));
-  max-height: 70vh;
+.memories__track img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: clamp(220px, 30vw, 400px);
+}
+.program-note {
+  margin: 18px 0;
+  font-size: 14px;
+  line-height: 1.9;
 }
