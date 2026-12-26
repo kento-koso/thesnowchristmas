@@ -55,6 +55,14 @@
     "height": 1620,
     "mode": "quality-88"
   },
+  "img/m/p1_snowplay.jpg": {
+    "path": "img/optimized/m/p1_snowplay.c45c89d9868c.webp",
+    "sourceBytes": 306862,
+    "outputBytes": 152994,
+    "width": 1440,
+    "height": 1620,
+    "mode": "quality-88"
+  },
   "img/m/shops_market.jpg": {
     "path": "img/optimized/m/shops_market.ef33b5a90bd6.webp",
     "sourceBytes": 192632,

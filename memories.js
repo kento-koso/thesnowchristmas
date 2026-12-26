@@ -1,9 +1,9 @@
-/* 開催写真：ゆっくり横に流れるギャラリー。指やホイールでも動かせる。 */
-(function () {
+/* 開催写真：上段は左へ、下段は右へゆっくり流れるギャラリー。指やホイールでも動かせる。 */
+document.querySelectorAll('.memories__flow').forEach((flow) => {
   'use strict';
-  const flow = document.getElementById('memories-flow');
-  const track = flow && flow.querySelector('.memories__track');
+  const track = flow.querySelector('.memories__track');
   if (!track) return;
+  const direction = flow.dataset.direction === 'reverse' ? -1 : 1;
   const SPEED = 36; // px / 秒
   const originals = Array.from(track.children);
   // 端で途切れないよう、同じ並びをもう一組つなげる
@@ -29,8 +29,9 @@
       position = flow.scrollLeft;
     } else {
       const width = loopWidth();
-      position += (SPEED * elapsed) / 1000;
+      position += (direction * SPEED * elapsed) / 1000;
       if (width > 0 && position >= width) position -= width;
+      if (width > 0 && position <= 0) position += width;
       flow.scrollLeft = position;
     }
     frame = requestAnimationFrame(step);
@@ -61,4 +62,4 @@
   }).observe(flow);
   document.addEventListener('visibilitychange', update);
   document.addEventListener('snow-motion-change', update);
-})();
+});
